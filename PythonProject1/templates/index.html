@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>instagram.com</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+.container {
+    width: 350px;
+    margin: 60px auto;
+    text-align: center;
+}
+.box {
+    background: white;
+    border: 1px solid #dbdbdb;
+    padding: 40px;
+}
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Segoe UI';
+    margin-bottom: 20px;
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #dbdbdb;
+    background: #fafafa;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #0095f6;
+    color: white;
+    border: none;
+    font-weight: bold;
+}
+.divider {
+    margin: 15px 0;
+    color: #999;
+}
+.footer {
+    margin-top: 20px;
+    color: #999;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <div class="box">
+        <div class="logo">Instagram</div>
+
+        <form action="/login" method="POST">
+            <input type="text" name="username" placeholder="Phone number, username, or email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit">Log In</button>
+        </form>
+
+        <div class="divider">OR</div>
+
+        <div style="color:#385185;">Log in with Facebook</div>
+        <br>
+        <div style="font-size:12px;">Forgot password?</div>
+    </div>
+
+    <div class="box" style="margin-top:10px;">
+        Don't have an account? <span style="color:#0095f6;">Sign up</span>
+    </div>
+
+    <div class="footer">
+        © 2026 Instagram from Meta
+    </div>
+</div>
+</body>
+</html>
